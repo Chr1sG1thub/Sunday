@@ -98,7 +98,7 @@ function getPositionAfterDistance(trackPoints, targetKm) {
 }
       
       ////////////////////////////////////////////////////////////////////////////////////////
-  async function getGpxBounds(gpxFilename) {
+  async function getGpxBounds(gpxFilename) { // this function isn't called!
   try {
     // Fetch the GPX file as text from the server
     const response = await fetch(gpxFilename);
